@@ -96,6 +96,10 @@ Input| Output
 - Output signal becomes smooth
 - High-frequency components are removed
 
+  
+<img width="2408" height="1080" alt="Image" src="https://github.com/user-attachments/assets/3e618b06-3654-4b43-8e8a-1f38e05eedb2" />
+
+
 # Frequency Response:
 - Passband → low frequencies
 - Stopband → high frequencies
