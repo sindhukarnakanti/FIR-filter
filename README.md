@@ -75,6 +75,10 @@ Input| Output
 # verilog output
 
 <img width="2418" height="1362" alt="Image" src="https://github.com/user-attachments/assets/2c77da92-eb75-4919-b374-acf7691b1786" />
+
+<img width="2420" height="1617" alt="Image" src="https://github.com/user-attachments/assets/fb45a938-caae-4539-9edc-012911f23a64" />
+
+
 # MATLAB Implementation
 
 # Code Explanation
