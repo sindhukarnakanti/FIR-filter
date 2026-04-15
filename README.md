@@ -27,7 +27,12 @@ Key Features:
 The FIR filter works using Multiply and Accumulate (MAC) operations:
 1. Store input samples using delay elements
 2. Multiply each sample with coefficients
-3. Add all results to produce output
+3. Add all results to produce output 
+
+# FIR-formula
+
+<img width="612" height="112" alt="WhatsApp Image 2026-04-16 at 12 27 53 AM" src="https://github.com/user-attachments/assets/f99e3ee4-338b-4bf1-b8c4-8d133712d969"
+
 
 # Verilog Implementation
 
@@ -72,6 +77,9 @@ Input| Output
 3| 9
 4| 16
 
+# verilog output
+
+<img width="2418" height="1362" alt="Image" src="https://github.com/user-attachments/assets/2c77da92-eb75-4919-b374-acf7691b1786" />
 # MATLAB Implementation
 
 # Code Explanation
